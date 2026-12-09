@@ -1,17 +1,15 @@
 {
-  "current_date": "2026-12-08",
-  "day_low_at": "2026-12-08T13:17:35.531706+08:00",
-  "day_low_rate": 8.6993,
-  "fixed_checkpoints_sent": [
-    13
-  ],
-  "last_alert_date": "2026-12-08",
+  "current_date": "2026-12-09",
+  "day_low_at": "2026-12-09T10:25:58.478351+08:00",
+  "day_low_rate": 8.7274,
+  "fixed_checkpoints_sent": [],
+  "last_alert_date": "2026-12-09",
   "last_alert_level": "strong",
-  "last_checked_at": "2026-12-09T00:59:22.453885+08:00",
-  "last_checkpoint_band": 8.69,
-  "last_checkpoint_hour": 13,
-  "last_rate": 8.6993,
-  "last_raw_rate": 869.93,
+  "last_checked_at": "2026-12-09T10:25:58.478351+08:00",
+  "last_checkpoint_band": null,
+  "last_checkpoint_hour": null,
+  "last_rate": 8.7274,
+  "last_raw_rate": 872.74,
   "last_threshold_level": "strong",
   "rebound_alert_sent": false,
   "regular_checkpoints_sent": []
