@@ -5,14 +5,15 @@
   "fixed_checkpoints_sent": [],
   "last_alert_date": "2026-12-29",
   "last_alert_level": "strong",
-  "last_checked_at": "2026-12-29T11:13:28.464301+08:00",
+  "last_checked_at": "2026-12-29T19:04:21.750258+08:00",
   "last_checkpoint_band": 8.56,
-  "last_checkpoint_hour": 11,
-  "last_rate": 8.5643,
-  "last_raw_rate": 856.43,
+  "last_checkpoint_hour": 19,
+  "last_rate": 8.5672,
+  "last_raw_rate": 856.72,
   "last_threshold_level": "strong",
   "rebound_alert_sent": false,
   "regular_checkpoints_sent": [
-    11
+    11,
+    19
   ]
 }
