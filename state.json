@@ -2,12 +2,14 @@
   "current_date": "2027-01-02",
   "day_low_at": "2027-01-02T14:19:58.894996+08:00",
   "day_low_rate": 8.4777,
-  "fixed_checkpoints_sent": [],
+  "fixed_checkpoints_sent": [
+    21
+  ],
   "last_alert_date": "2027-01-02",
   "last_alert_level": "strong",
-  "last_checked_at": "2027-01-02T14:19:58.894996+08:00",
-  "last_checkpoint_band": null,
-  "last_checkpoint_hour": null,
+  "last_checked_at": "2027-01-02T21:57:28.136127+08:00",
+  "last_checkpoint_band": 8.47,
+  "last_checkpoint_hour": 21,
   "last_rate": 8.4777,
   "last_raw_rate": 847.77,
   "last_threshold_level": "strong",
